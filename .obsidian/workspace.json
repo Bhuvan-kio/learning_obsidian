@@ -11,17 +11,10 @@
             "id": "8ee0f75a30df5e90",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Untitled.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Untitled"
+              "title": "New tab"
             }
           }
         ]
@@ -214,9 +207,9 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "8ee0f75a30df5e90",
+  "active": "bc77deb3bf183e84",
   "lastOpenFiles": [
-    "Untitled.md",
+    "bitchaassss.md",
     "dsa/dsa/Untitled.md",
     "html/Basic HTML Review.md",
     "html/HTML - Chapter 1 Notes.md",

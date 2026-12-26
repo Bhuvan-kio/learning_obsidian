@@ -1,0 +1,250 @@
+{
+  "main": {
+    "id": "8e381017f7a6c86d",
+    "type": "split",
+    "children": [
+      {
+        "id": "38241fa1f19d9950",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "56b9258b3f82248b",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "42c3e1ba4e2e5e55",
+    "type": "split",
+    "children": [
+      {
+        "id": "e752cd4ba5ac3cf2",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "bc77deb3bf183e84",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "byCreatedTimeReverse",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "6371074445244ba8",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "tag:#Problem",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "ed2cbf38ffe47382",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "b0162ff15bbb8a1a",
+    "type": "split",
+    "children": [
+      {
+        "id": "fac474d5f4f75135",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "cc1433af510b9d00",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "0f6cbc58401db83e",
+            "type": "leaf",
+            "pinned": true,
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "pinned": true,
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
+          },
+          {
+            "id": "069b81871934c4ec",
+            "type": "leaf",
+            "pinned": true,
+            "state": {
+              "type": "git-history-view",
+              "state": {},
+              "pinned": true,
+              "icon": "history",
+              "title": "History"
+            }
+          },
+          {
+            "id": "4b272419c9fb3f37",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "dsa/dsa/Two Sum.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "f68d888764103094",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "dsa/dsa/Two Sum.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "b94b0d35683c18f9",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "f7955c0b4ad65173",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "dsa/dsa/Two Sum.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "obsidian-git:Open Git source control": false,
+      "random-note:Open random note": false,
+      "copilot:Open Copilot Chat": false
+    }
+  },
+  "active": "56b9258b3f82248b",
+  "lastOpenFiles": [
+    "dsa/dsa/Untitled.md",
+    "html/Basic HTML Review.md",
+    "html/HTML - Chapter 1 Notes.md",
+    "Untitled.md",
+    "html",
+    "dsa/dsa/Find Peak Element.md",
+    "dsa/Symposium spends.md",
+    "dsa/dsa/Binary search.md",
+    "dsa/dsa/Search in Rotated Sorted Array.md",
+    "dsa/dsa/Two Sum.md",
+    "dsa/dsa/Contains Duplicate.md",
+    "dsa/Study order.base",
+    "dsa/Goals.md",
+    "dsa/Pattern Recognition.md",
+    "dsa/dsa/Top K Frequent Elements.md",
+    "dsa/dsa/Valid anagram.md",
+    "dsa/dsa/Product of Array Except Self.md",
+    "dsa/dsa/Group Anagrams.md",
+    "dsa/mocks/DSA Mock Interview Set - 2 (Pattern  Recognition).md",
+    "dsa/mocks/DSA Mock Interview Set - 1 (Easy).md",
+    "dsa/mocks/Mock 2.md",
+    "dsa/mocks/Mock 1.md",
+    "dsa/mocks",
+    "copilot/copilot-custom-prompts/Make longer.md",
+    "dsa/dsa/Untitled.base",
+    "dsa/README.md",
+    "copilot/copilot-custom-prompts/Rewrite as tweet thread.md",
+    "copilot/copilot-custom-prompts/Make shorter.md",
+    "copilot/copilot-custom-prompts/Simplify.md",
+    "copilot/copilot-custom-prompts/Translate to Chinese.md",
+    "copilot/copilot-custom-prompts",
+    "copilot",
+    "Untitled.base",
+    "dsa/dsa",
+    "dsa",
+    "Untitled 1.base"
+  ]
+}

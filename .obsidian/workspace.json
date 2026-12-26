@@ -103,11 +103,9 @@
           {
             "id": "0f6cbc58401db83e",
             "type": "leaf",
-            "pinned": true,
             "state": {
               "type": "git-view",
               "state": {},
-              "pinned": true,
               "icon": "git-pull-request",
               "title": "Source Control"
             }
@@ -205,10 +203,11 @@
       "bases:Create new base": false,
       "obsidian-git:Open Git source control": false,
       "random-note:Open random note": false,
-      "copilot:Open Copilot Chat": false
+      "copilot:Open Copilot Chat": false,
+      "github-sync:Sync with Remote": false
     }
   },
-  "active": "56b9258b3f82248b",
+  "active": "0f6cbc58401db83e",
   "lastOpenFiles": [
     "dsa/dsa/Untitled.md",
     "html/Basic HTML Review.md",

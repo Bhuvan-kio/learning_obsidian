@@ -4,17 +4,24 @@
     "type": "split",
     "children": [
       {
-        "id": "38241fa1f19d9950",
+        "id": "8130db6ee0b346fe",
         "type": "tabs",
         "children": [
           {
-            "id": "56b9258b3f82248b",
+            "id": "8ee0f75a30df5e90",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Untitled.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Untitled"
             }
           }
         ]
@@ -207,12 +214,12 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "56b9258b3f82248b",
+  "active": "8ee0f75a30df5e90",
   "lastOpenFiles": [
+    "Untitled.md",
     "dsa/dsa/Untitled.md",
     "html/Basic HTML Review.md",
     "html/HTML - Chapter 1 Notes.md",
-    "Untitled.md",
     "html",
     "dsa/dsa/Find Peak Element.md",
     "dsa/Symposium spends.md",
